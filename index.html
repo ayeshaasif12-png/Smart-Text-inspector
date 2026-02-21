@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Text Inspector</title>
+    <style>
+      
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #7e0137 0%, #6a1a36 50%, #c22856 100%);
+            color: white;
+        }
+
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            width: 90%;
+            max-width: 500px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #d31c7b;
+            color: white;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .me {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #ffe;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>SMART TEXT INSPECTOR</h1>
+        <input type="text" placeholder="Enter the text here..." id="textInput">
+        <br>
+        <button onclick="analyzeText()">Analyze Text</button>
+        <div class="me">Method of STRING project by Ayesha</div>
+    </div>
+
+    <script src="strings.js">   </script>
+</body>
+
+</html>
